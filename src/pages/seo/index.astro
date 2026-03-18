@@ -1,0 +1,14 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import SEODashboard from './_components/SEODashboard';
+
+export const prerender = false;
+---
+
+<Layout title="SEO Automation - AI-Powered Landing Page Generator">
+    <h1 class="mb-4">SEO Automation</h1>
+    <p class="text-lg text-gray-300 mb-10">
+        AI-powered end-to-end SEO automation: competitor research, keyword analysis, content creation, and one-click landing page publishing.
+    </p>
+    <SEODashboard client:load />
+</Layout>
